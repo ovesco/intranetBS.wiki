@@ -1,3 +1,5 @@
 # Intro
 
-# Installation
+# But
+
+# Vue d'ensemble des fonctionnalités
