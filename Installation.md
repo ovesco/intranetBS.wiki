@@ -14,7 +14,7 @@
 
 # Données
 ## Générer des données de test
-> php app/console commandes:???
+> php app/console app:populate fill 500
 
 ## Indexer le contenu à rechercher
-> php app/console elastica:???
+> php app/console fos:elastica:populate
