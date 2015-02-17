@@ -8,10 +8,9 @@
 
 # Mise en route
 ## Initialiser la base de données
-
-## Peupler la base de donnée
 > php app/console doctrine:schema:create
 
+## Peupler la base de donnée
 > php app/console doctrine:schema:update --force
 
 # Données
