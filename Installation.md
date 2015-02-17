@@ -14,6 +14,7 @@
 
 # Données
 ## Générer des données de test
+> php app/console app:populate create
 > php app/console app:populate fill 500
 
 ## Indexer le contenu à rechercher
