@@ -11,6 +11,7 @@
 
 ## Peupler la base de donnée
 > php app/console doctrine:schema:create
+
 > php app/console doctrine:schema:update --force
 
 # Données
