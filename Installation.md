@@ -22,5 +22,8 @@
 ## Générer les droits
 > php app/console security:roles:build roles.yml
 
+## Générer un user de login
+Ajouter manuellement avec phpmyadmin dans security_users et roles_users
+
 ## Indexer le contenu à rechercher
 > php app/console fos:elastica:populate
