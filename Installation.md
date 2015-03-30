@@ -19,5 +19,8 @@
 
 > php app/console app:populate fill 500
 
+## Générer les droits
+> php app/console security:roles:build roles.yml
+
 ## Indexer le contenu à rechercher
 > php app/console fos:elastica:populate
