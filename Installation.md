@@ -34,8 +34,15 @@ Pour faire fonctionner le bundle FOSElasticaBundle, il est nécessaire d'avoir i
 #### Elasticsearch sur Macosx
 
 > brew update
+
 > brew install elasticsearch
+
 > brew info elasticsearch //liste des commandes pour démarré le service
+
+Il faut s'assurer des droits corrects pour le fichier *.plist
+
+> sudo chmod 600 *.plist // modification des droits
+> sudo chown root *.plist // changement du propriétaire pour "root"
 
 ### Initialisation de FOSelasticaBundle
 > php app/console fos:elastica:populate
