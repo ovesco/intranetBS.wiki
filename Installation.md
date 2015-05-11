@@ -4,24 +4,28 @@
 ## Installer composer
 
 ## Installer les dépendances à l'aide de composer
-> composer update
-
+```
+composer update
+```
 # Mise en route
 ## Initialiser la base de données
-> php app/console doctrine:schema:create
-
+```
+php app/console doctrine:schema:create
+```
 ## Peupler la base de donnée
-> php app/console doctrine:schema:update --force
-
+```
+php app/console doctrine:schema:update --force
+```
 # Données
 ## Générer des données de test
-> php app/console app:populate create
-
-> php app/console app:populate fill 500
-
+```
+php app/console app:populate create
+php app/console app:populate fill 500
+```
 ## Générer les droits
-> php app/console security:roles:build roles.yml
-
+```
+php app/console security:roles:build roles.yml
+```
 ## Générer un user de login
 Ajouter manuellement avec phpmyadmin dans security_users et roles_users
 
@@ -32,17 +36,15 @@ Ajouter manuellement avec phpmyadmin dans security_users et roles_users
 Pour faire fonctionner le bundle FOSElasticaBundle, il est nécessaire d'avoir installer le programme "elasticsearch" comme service sur son server.
 
 #### Elasticsearch sur MacOSX
-
-> brew update
-
-> brew install elasticsearch
-
-> brew info elasticsearch //liste des commandes pour démarré le service
-
+```
+brew update
+brew install elasticsearch
+brew info elasticsearch //liste des commandes pour démarré le service
+```
 Commencer par la commande qui crée le lien suivant:
-
-> sudo ln -sfv /usr/local/opt/elasticsearch/*.plist ~/Library/LaunchAgents
-
+```
+sudo ln -sfv /usr/local/opt/elasticsearch/*.plist ~/Library/LaunchAgents
+```
 Ceci met elasticsearch dans les services à lancer au démarrage pour cette session
 
 Il faut s'assurer des droits corrects pour le fichier *.plist
