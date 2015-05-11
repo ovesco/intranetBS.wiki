@@ -26,4 +26,16 @@
 Ajouter manuellement avec phpmyadmin dans security_users et roles_users
 
 ## Indexer le contenu à rechercher
+
+### Installation de elasticsearch
+
+Pour faire fonctionner le bundle FOSElasticaBundle, il est nécessaire d'avoir installer le programme "elasticsearch" comme service sur son server.
+
+#### Elasticsearch sur Macosx
+
+> brew update
+> brew install elasticsearch
+> brew info elasticsearch //liste des commandes pour démarré le service
+
+### Initialisation de FOSelasticaBundle
 > php app/console fos:elastica:populate
