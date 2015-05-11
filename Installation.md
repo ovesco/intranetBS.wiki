@@ -65,11 +65,11 @@ mettre:
 > elastic_port: 9200
 
 en lieu et place de:
-'''
+```
 > elastic_host: lcoalhost
 
 > elastic_port: 9200
-'''
+```
 ### Initialisation de FOSelasticaBundle
 
 > php app/console fos:elastica:reset --force
