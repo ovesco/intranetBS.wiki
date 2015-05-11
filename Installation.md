@@ -31,13 +31,19 @@ Ajouter manuellement avec phpmyadmin dans security_users et roles_users
 
 Pour faire fonctionner le bundle FOSElasticaBundle, il est nécessaire d'avoir installer le programme "elasticsearch" comme service sur son server.
 
-#### Elasticsearch sur Macosx
+#### Elasticsearch sur MacOSX
 
 > brew update
 
 > brew install elasticsearch
 
 > brew info elasticsearch //liste des commandes pour démarré le service
+
+Commencer par la commande qui crée le lien suivant:
+
+> sudo ln -sfv /usr/local/opt/elasticsearch/*.plist ~/Library/LaunchAgents
+
+Ceci met elasticsearch dans les services à lancer au démarrage pour cette session
 
 Il faut s'assurer des droits corrects pour le fichier *.plist
 
@@ -55,7 +61,17 @@ c'est que la configuration ne peut pas résoudre le "localhost" donc dans parame
 
 mettre:
 > elastic_host: 127.0.0.1
+
+> elastic_port: 9200
+
+en lieu et place de:
+
+> elastic_host: lcoalhost
+
 > elastic_port: 9200
 
 ### Initialisation de FOSelasticaBundle
+
+> php app/console fos:elastica:reset --force
+
 > php app/console fos:elastica:populate
