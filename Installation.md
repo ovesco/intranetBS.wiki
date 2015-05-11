@@ -45,5 +45,17 @@ Il faut s'assurer des droits corrects pour le fichier *.plist
 
 > sudo chown root *.plist // changement du propriétaire pour "root"
 
+Ensuite si l'erreur suivante survient: 
+
+>[Elastica\Exception\Connection\HttpException]  
+
+> Couldn't connect to host, Elasticsearch down? 
+
+c'est que la configuration ne peut pas résoudre le "localhost" donc dans parameters.yml
+
+mettre:
+> elastic_host: 127.0.0.1
+> elastic_port: 9200
+
 ### Initialisation de FOSelasticaBundle
 > php app/console fos:elastica:populate
